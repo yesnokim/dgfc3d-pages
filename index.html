@@ -1,12 +1,12 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>대팍 산책 · 대구iM뱅크PARK</title>  <script type="module" crossorigin src="./assets/index-B2FO72IX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D9wSRbFw.css">
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>대팍 산책 · 대구iM뱅크PARK</title>  <script type="module" crossorigin src="./assets/index-iM-_Lh6h.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CPUJa85G.css">
 </head>
 <body><div id="world">
 <header><div id="brand"><svg width="34" height="37" viewBox="0 0 34 37"><path fill="#86dbff" d="M1 3L17 0l16 3v17Q31 30 17 37Q3 30 1 20Z"/><path fill="#082444" d="M7 8h12a10 10 0 0 1 0 20h-8l4-6h4a4 4 0 0 0 0-8H7zM7 16h7L7 27z"/></svg><div><small>DAEGU FC　/　3D TOUR</small><b>대구iM뱅크PARK</b></div></div>
 <button id="places"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>장소 이동</button></header>
 <div id="hint">왼쪽 이동　·　오른쪽 시선　·　가로로 돌려 보세요</div>
 <div id="move"></div><div id="tag"></div>
-<div id="actions"><button id="tryKeeper" hidden>⚽ 골키퍼 체험</button><button id="tryShot" hidden>슈팅 체험</button><button id="name">✎　<span id="nickname">대구팬</span></button><button id="home">↺　시작 위치</button></div>
+<div id="actions"><button id="tryKeeper" hidden>⚽ 골키퍼 체험</button><button id="tryShot" hidden>슈팅 체험</button><button id="practice" hidden>선수 훈련</button><button id="name">✎　<span id="nickname">대구팬</span></button><button id="home">↺　시작 위치</button></div>
 <dialog id="editor"><form><small>MY PLAYER</small><h2>캐릭터 꾸미기</h2><input required maxlength="12" placeholder="이름을 입력하세요" aria-label="캐릭터 이름"><label>상의<select id="kit"><option value="home">대구FC 홈 유니폼</option><option value="away">원정팀 유니폼</option><option value="plain">일상복</option></select></label>
 <label>바지<select id="pants"><option>네이비</option><option>화이트</option><option>블랙</option><option>데님</option></select></label>
 <label>모자<select id="hat"><option>네이비 캡</option><option>하늘색 캡</option><option>화이트 비니</option><option>착용 안 함</option></select></label>
@@ -22,6 +22,8 @@
  <div id="brief">
   <small>DAEGU FC　 /　 CHALLENGE</small>
   <h2 id="briefTitle"></h2><p id="briefText"></p>
+  <div id="decision" hidden><button id="decline">거절</button><button id="accept">수락</button></div>
+  <div id="signing" hidden><label>등번호 <select id="squadNo"></select></label><button id="join">훈련 시작</button></div>
   <button id="begin"></button>
  </div>
  <div id="matchHUD">
@@ -32,7 +34,7 @@
  </div>
 </div>
 <div id="talk" hidden>
- <div id="bubble"><small>김루원</small><strong id="speech"></strong></div>
+ <div id="bubble"><small id="speaker">김루원</small><strong id="speech"></strong></div>
  <div id="answers"></div>
 </div>
 <span id="ihyeon" class="childName" hidden>김이현</span><span id="ruwon" class="childName" hidden>김루원</span>
